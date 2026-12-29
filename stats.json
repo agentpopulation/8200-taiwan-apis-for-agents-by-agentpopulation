@@ -1,0 +1,40 @@
+{
+ "repo": "8200-taiwan-apis-for-agents-by-agentpopulation",
+ "title": "Taiwan API endpoints",
+ "kind": "country",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 8296,
+ "unique_urls": 8296,
+ "services": 66,
+ "formats": {
+  "json": 3875,
+  "csv": 4260,
+  "xml": 158,
+  "geojson": 3
+ },
+ "categories": {
+  "Government & Open Data": 5113,
+  "Navigation & Geo/Maps": 3131,
+  "Finance": 21,
+  "Hydrology & Oceans": 13,
+  "Transport & Mobility": 10,
+  "Environment": 8
+ },
+ "tested_range": {
+  "min": "2026-12-16",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows where `country` is `TW` (the country code of the host, or the region the ArcGIS Online organisation gives for itself)",
+ "files": [
+  {
+   "name": "data/Taiwan_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 8296
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
